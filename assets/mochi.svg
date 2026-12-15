@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="208" viewBox="0 0 900 208" role="img" aria-labelledby="title desc">
+  <title id="title">Mochi · Neovim plugins in Lua</title>
+  <desc id="desc">The Mochi tree and init.lua list three Neovim plugins for running AI agents in tmux, debugging with DAP, and editing and previewing Markdown.</desc>
+
+  <defs>
+    <clipPath id="editor">
+      <rect x="14" y="14" width="872" height="180" rx="12"/>
+    </clipPath>
+    <style>
+      text { font-family: 'JetBrains Mono', 'JetBrainsMono NF', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace }
+      @media (prefers-reduced-motion: no-preference) {
+        .cursor { animation: blink 2.6s ease-in-out infinite }
+        @keyframes blink {
+          0%, 35%, 100% { opacity: 1 }
+          58%, 77% { opacity: .2 }
+        }
+      }
+    </style>
+  </defs>
+
+  <rect width="900" height="208" fill="#010409"/>
+  <rect x="13.5" y="13.5" width="873" height="181" rx="12.5" fill="#0b1119" stroke="#303b46"/>
+  <g clip-path="url(#editor)">
+    <rect x="14" y="14" width="194" height="148" fill="#0d151e"/>
+    <rect x="14" y="127" width="194" height="26" fill="#142a2b"/>
+    <path d="M208.5 14V162" stroke="#28333e"/>
+    <rect x="14" y="162" width="872" height="32" fill="#111b25"/>
+    <path d="M14 162H119L129 178L119 194H14Z" fill="#153831"/>
+  </g>
+
+  <g id="tree" font-size="16" fill="#c2d0dd">
+    <g fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M33 41V30H39L41 32H49V41Z" stroke="#63ddb2"/>
+      <path d="M41 49V136Q41 140 45 140H55M41 62H55M41 88H55M41 114H55" stroke="#39675d" stroke-width="1.2"/>
+      <path d="M65 57L70 62L65 67M73 67H79" stroke="#8fabbf"/>
+      <path d="M67 85H77V90A5 5 0 0 1 67 90ZM70 82H74M64 85L67 87M80 85L77 87M64 92L67 90M80 92L77 90M72 86V91" stroke="#8fabbf"/>
+      <path d="M64 118V110L68 115L72 110V118M78 110V118M75 115L78 118L81 115" stroke="#8fabbf"/>
+    </g>
+    <circle cx="71" cy="141" r="6.5" fill="#72c6ef"/>
+    <circle cx="73.5" cy="138.5" r="2.5" fill="#142a2b"/>
+    <circle cx="78" cy="134" r="1.6" fill="#72c6ef"/>
+    <text x="61" y="41" fill="#e1eaf2" font-weight="600">~/mochi</text>
+    <text x="91" y="67">tmux</text>
+    <text x="91" y="93">dap</text>
+    <text x="91" y="119">markdown</text>
+    <text x="91" y="145" fill="#70e4bb">init.lua</text>
+  </g>
+
+  <g id="buffer" font-size="17">
+    <g text-anchor="end" font-size="15" fill="#788c9f">
+      <text x="242" y="41">1</text>
+      <text x="242" y="67">2</text>
+      <text x="242" y="93">3</text>
+      <text x="242" y="119">4</text>
+      <text x="242" y="145" fill="#70e4bb">5</text>
+    </g>
+    <g fill="#d8e1eb">
+      <text x="264" y="41"><tspan fill="#bcaaed">return</tspan> {</text>
+      <text x="284" y="67"><tspan fill="#82dfbc">"pyxyzc/mochitmux.nvim"</tspan>,</text>
+      <text x="284" y="93"><tspan fill="#82dfbc">"pyxyzc/mochidap.nvim"</tspan>,</text>
+      <text x="284" y="119"><tspan fill="#82dfbc">"pyxyzc/mochimarkdown.nvim"</tspan>,</text>
+      <rect class="cursor" x="263.5" y="130.5" width="11" height="19" rx="1" fill="#38eaaa" fill-opacity=".24" stroke="#59dcae"/>
+      <text x="264" y="145">}</text>
+    </g>
+    <g fill="#9aa9b9" font-size="16">
+      <text x="598" y="67">-- Run AI agents in tmux</text>
+      <text x="598" y="93">-- Cycle through DAP panels</text>
+      <text x="598" y="119">-- Edit &amp; preview Markdown</text>
+    </g>
+  </g>
+
+  <g id="status" font-size="14" fill="#a7b9c8">
+    <g transform="translate(32 170)">
+      <path d="M0 3L4 0V16L0 12Z" fill="#60b9d5"/>
+      <path d="M10 3L14 0V13L10 16Z" fill="#32bf96"/>
+      <path d="M0 3L4 0L14 13L10 16Z" fill="#8ae6a3"/>
+    </g>
+    <text x="57" y="183" fill="#78eabf" font-weight="700">NORMAL</text>
+    <text x="146" y="183">~/mochi/init.lua</text>
+    <text x="789" y="183" fill="#83cce6">lua</text>
+    <path d="M829.5 172V184" stroke="#415162"/>
+    <text x="865" y="183" text-anchor="end">5:1</text>
+  </g>
+</svg>
